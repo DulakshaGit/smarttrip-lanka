@@ -1,3 +1,5 @@
+![SmartTrip Lanka](hero.png)
+
 # SmartTrip Lanka 🧭
 
 A web app that says if a place in Sri Lanka is good to visit in your month, and why.
