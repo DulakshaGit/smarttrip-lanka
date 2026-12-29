@@ -1,8 +1,13 @@
 [theme]
 base = "light"
-primaryColor = "#1f6f8b"
-secondaryBackgroundColor = "#eef4f5"
-textColor = "#12303b"
+primaryColor = "#0b7a75"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#e3f4f2"
+textColor = "#0c2f35"
+borderColor = "#bfe0dd"
+baseRadius = "16px"
+metricValueFontSize = "1.6rem"
+font = "Figtree:https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap"
 
 [browser]
 gatherUsageStats = false
