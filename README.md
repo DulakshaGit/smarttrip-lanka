@@ -2,6 +2,8 @@
 
 A web app that says if a place in Sri Lanka is good to visit in your month, and why.
 
+**[Open the app](https://smarttrip-lanka-ai.streamlit.app)**
+
 ## Pages
 
 - **Plan a trip**: makes a day plan from your month, interests, provinces and ticket budget
